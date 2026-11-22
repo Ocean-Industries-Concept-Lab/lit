@@ -51,9 +51,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: 24.5
-          cache: 'npm'
-          cache-dependency-path: lit/package-lock.json
+          node-version-file: lit/package.json
 
       # Note: trusted publishing (OIDC) requires npm >= 11.5.1. Node 24.5 bundles
       # exactly 11.5.1, so no upgrade step is needed. Don't add one that installs
