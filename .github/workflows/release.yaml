@@ -52,6 +52,10 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version-file: lit/package.json
+          package-manager-cache: false
+
+      - name: Install npm 12
+        run: npm install --global npm@^12
 
       # Note: trusted publishing (OIDC) requires npm >= 11.5.1. Node 24.5 bundles
       # exactly 11.5.1, so no upgrade step is needed. Don't add one that installs
